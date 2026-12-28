@@ -332,16 +332,13 @@ This project stands on the work of the people and communities below. **It does n
 
 Thanks also to the forum communities documenting PSA head units and clusters.
 
-## License
+##License
 
-Not chosen yet — to be set before the first public release.
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0). See the LICENSE file for the full text.
 
-Guidance for choosing:
+GPL-3.0 was chosen because the project builds on, and may reuse code from, GPL projects in the PSA ecosystem (for example psa-nac-toolbox, GPL-3.0), and because it keeps the work open: anything built on top must stay open too.
 
-- If this project **reuses code** from a GPL source above (for example the Android Auto reading from psa-nac-toolbox, GPL-3.0, or open-my-nac, GPL-2.0-only), the combined work must be released under a **compatible GPL license** (GPL-3.0-or-later is the safe choice). This is an obligation of those licenses, not a preference.
-- If this project **contains only original code** and uses the other projects as documentation and reference (not as copied code), reading only data/specs from PSA-RE (Apache-2.0), then a permissive license such as **MIT** or **Apache-2.0** is possible.
-
-Whatever is chosen, keep every reused source under its own license and attribution. Add a `LICENSE` file to the repository that matches the choice.
+Reused sources keep their own license and attribution (see Acknowledgements). Data and specifications read from PSA-RE are under Apache-2.0, which is compatible with GPL-3.0.
 
 ## Disclaimer
 
